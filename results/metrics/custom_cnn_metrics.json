@@ -1,0 +1,11 @@
+{
+    "model": "Custom CNN",
+    "test_loss": 0.8207,
+    "accuracy": 0.6562,
+    "macro_precision": 0.596,
+    "macro_recall": 0.5997,
+    "macro_f1": 0.5894,
+    "weighted_f1": 0.6626,
+    "parameters": 389667,
+    "latency_ms": 31.87
+}

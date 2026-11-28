@@ -1,0 +1,11 @@
+{
+    "model": "ViT-B/16",
+    "test_loss": 0.5034,
+    "accuracy": 0.8701,
+    "macro_precision": 0.8445,
+    "macro_recall": 0.8396,
+    "macro_f1": 0.8417,
+    "weighted_f1": 0.869,
+    "parameters": 85800963,
+    "latency_ms": 22.18
+}

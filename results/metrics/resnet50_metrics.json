@@ -1,0 +1,11 @@
+{
+    "model": "ResNet-50",
+    "test_loss": 0.5508,
+    "accuracy": 0.8714,
+    "macro_precision": 0.8575,
+    "macro_recall": 0.8354,
+    "macro_f1": 0.8441,
+    "weighted_f1": 0.8678,
+    "parameters": 23514179,
+    "latency_ms": 12.43
+}

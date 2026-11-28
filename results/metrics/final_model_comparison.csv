@@ -1,0 +1,5 @@
+model,test_loss,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,parameters,latency_ms,train_time_sec
+ResNet-50,0.5508,0.8714,0.8575,0.8354,0.8441,0.8678,23514179,12.43,0.0
+ViT-B/16,0.5034,0.8701,0.8445,0.8396,0.8417,0.869,85800963,22.18,724.6
+EfficientNet-B0,0.5064,0.8675,0.8486,0.832,0.8394,0.8654,4011391,7.68,0.0
+Custom CNN,0.8207,0.6562,0.596,0.5997,0.5894,0.6626,389667,31.87,2127.9

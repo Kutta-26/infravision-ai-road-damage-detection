@@ -1,0 +1,7 @@
+image,actual_class,predicted_class,confidence_pct,risk_score
+20250216_164521_crop_0_crack.jpg,crack,pothole,79.81,63.85
+20250216_164521_crop_1_crack.jpg,crack,crack,97.4,58.44
+20250216_164521_crop_2_crack.jpg,crack,crack,59.76,35.86
+20250216_164521_crop_3_crack.jpg,crack,manhole,39.7,27.79
+20250219_164838_crop_3_crack.jpg,crack,crack,52.8,31.68
+20250219_164838_crop_4_crack.jpg,crack,crack,95.17,57.1

@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large Datasets (downloadable via dataset/README or Zenodo DOI)
+dataset/raw/
+dataset/RDD2022/
+dataset/damage_crops/
+
+# Large intermediate checkpoints (>100MB GitHub limit)
+models/vit/*.pth
+models/resnet50/*.pth
+models/efficientnet/*.pth
+models/custom_cnn/*.pth
+
+# Temporary & Gradio cache
+.gradio/
+flagged/
